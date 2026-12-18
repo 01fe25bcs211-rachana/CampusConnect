@@ -15,7 +15,7 @@ import Feedback from './pages/Feedback';
 function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="app-wrapper">
           <Navbar />
           <main className="main-content">
